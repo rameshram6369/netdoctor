@@ -1,0 +1,25 @@
+netdoctor  2026-12-05 16:14  Linux  host=modal
+[SIMULATED FAULT: dns  (training mode, not a real network fault)]
+------------------------------------------------------------
+[PASS] 1. Local IP address          172.20.154.62
+[PASS] 2. Default gateway           172.20.0.1 (no ping reply, router blocks ping, but traffic passes)
+[PASS] 3. Internet by IP (no DNS)   8.8.8.8
+[FAIL] 4. DNS name lookup           example.com did not resolve
+[FAIL] 5. HTTPS website             https://example.com failed
+------------------------------------------------------------
+RESULT: first failing layer = 4. DNS name lookup
+NEXT STEP: Internet works by IP but names do not resolve. Likely a DNS problem. Try another DNS server (for example 8.8.8.8) and flush the cache (Windows: ipconfig /flushdns).
+
+===== ticket note =====
+Network troubleshooting note
+Date: 2026-12-05 16:14
+Host: modal (Linux)
+(Training run with simulated fault: dns)
+Checks:
+- 1. Local IP address: OK (172.20.154.62)
+- 2. Default gateway: OK (172.20.0.1 (no ping reply, router blocks ping, but traffic passes))
+- 3. Internet by IP (no DNS): OK (8.8.8.8)
+- 4. DNS name lookup: FAILED (example.com did not resolve)
+- 5. HTTPS website: FAILED (https://example.com failed)
+Likely cause: 4. DNS name lookup failed first.
+Action: Internet works by IP but names do not resolve. Likely a DNS problem. Try another DNS server (for example 8.8.8.8) and flush the cache (Windows: ipconfig /flushdns).

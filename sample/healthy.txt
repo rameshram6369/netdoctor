@@ -1,0 +1,9 @@
+netdoctor  2026-12-05 16:14  Linux  host=modal
+------------------------------------------------------------
+[PASS] 1. Local IP address          172.20.154.62
+[PASS] 2. Default gateway           172.20.0.1 (no ping reply, router blocks ping, but traffic passes)
+[PASS] 3. Internet by IP (no DNS)   8.8.8.8
+[PASS] 4. DNS name lookup           example.com -> 104.20.23.154
+[PASS] 5. HTTPS website             https://example.com -> HTTP 200
+------------------------------------------------------------
+RESULT: all layers pass. The network looks healthy.

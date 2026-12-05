@@ -1,0 +1,10 @@
+test_all_pass (test_netdoctor.Logic) ... ok
+test_dns_is_first_failure (test_netdoctor.Logic) ... ok
+test_every_layer_has_advice (test_netdoctor.Logic) ... ok
+test_simulated_gateway_fault (test_netdoctor.Logic) ... ok
+test_ticket_mentions_cause (test_netdoctor.Logic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
