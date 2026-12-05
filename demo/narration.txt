@@ -1,0 +1,23 @@
+NARRATION SCRIPT: netdoctor demo (video length 82.8 seconds, silent video with on-screen text)
+Each part matches one scene. Start each part at its start time. Keep each part within its length.
+
+[Part 1] start 0:00, length 7 s
+Hello, I am Rameshkannan, an IT support engineer. This is netdoctor, a small project I built to learn troubleshooting.
+
+[Part 2] start 0:07, length 15 s
+When a user says "my internet is not working", I check five things in order. First the IP address. Then the router. Then the internet by IP. Then DNS. Then a website. The first check that fails shows the cause.
+
+[Part 3] start 0:22, length 12 s
+Run one. I start the tool. All five checks pass, so the network is healthy.
+
+[Part 4] start 0:34, length 16.8 s
+Run two is practice mode. I pretend DNS is broken. Steps one to three pass, so the internet works by IP. Step four fails. So the tool says the problem is DNS, and gives me the next step to try.
+
+[Part 5] start 0:50.8, length 13 s
+The tool also writes a short note. I can paste this note straight into the helpdesk ticket.
+
+[Part 6] start 1:03.8, length 10 s
+There are five small tests. They check the logic that finds the first failing step. All five pass.
+
+[Part 7] start 1:13.8, length 9 s
+This is a learning project. It is small, so I can explain every line. The code and the guide are on my GitHub.
