@@ -59,7 +59,7 @@ python -m unittest -v
 - `test_netdoctor.py` - tests
 - `WALKTHROUGH.md` - plain explanation of each part, with interview questions
 - `sample/` - real saved outputs
-- `demo/` - demo video
+- `demo/` - demo video with voiceover (`netdoctor-demo.mp4`) and its narration script (`narration.txt`)
 
 ## Limits (honest notes)
 
