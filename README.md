@@ -4,6 +4,12 @@ A small Python tool that answers one question: **"My internet is not working. Wh
 
 > **Learning project.** I built this to practise IT support troubleshooting. It is small on purpose, so I can explain every line. It is not a production monitoring tool.
 
+## Demo video
+
+https://github.com/user-attachments/assets/b7b5911d-56f1-4eaa-975f-b9e75060ce27
+
+*83-second demo with voiceover. The simulated fault run is labelled SIMULATED on screen.*
+
 ## The idea
 
 When a user says "no internet", a support engineer checks things in a fixed order. The first check that fails shows where the problem is. `netdoctor` runs the same 5 checks:
